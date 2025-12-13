@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jola & Jkai</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <header id="main-header">
+        <div class="header-content-wrapper">
+            <div class="logo-text">
+                <span class="animated-logo-text">Jola &amp; JKai</span>
+            </div>
+            <nav id="navbar">
+                <a href="#home-section" class="nav-link active">Home</a>
+                <a href="#about-project" class="nav-link">About</a>
+                <a href="#profile-details" class="nav-link">Profile</a>
+                <a href="#contact-info" class="nav-link">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+
+    <main>
+        
+        <section id="home-section" class="content-section active-section">
+            <div class="home-grid">
+                <div class="welcome-container">
+                    <h1 class="fancy-title">Welcome to Our Creative Space</h1>
+                    <p class="welcome-message">
+                        We are Jocel Kai Binalla and Jolalyn Macadat, two students from BSIT 1A passionate about aesthetic design and structural integrity in web development. Explore our profile to learn more about our skills, goals, and collaborative vision.
+                    </p>
+                    <a href="#about-project" class="cta-button" onclick="showSection('about-project')">Learn About Our Project →</a>
+                </div>
+
+                <div id="home-carousel" class="carousel-wrapper">
+                    <div class="carousel-container">
+                        <div class="carousel-track">
+                            <img src="images/hellokitty.jpg" alt="Jocel Kai Photo 1" class="carousel-slide">
+                            <img src="images/hellokitty2.jpg" alt="Jolalyn Photo 2" class="carousel-slide">
+                            <img src="images/hellokittyfamily.jpg" alt="Jocel Kai Photo 3" class="carousel-slide">
+                            <img src="images/hellokittystudying.jpg" alt="Carousel Slide 4" class="carousel-slide">
+                            <img src="images/hellokittytimemanagement.jpg" alt="Carousel Slide 5" class="carousel-slide">
+                            <img src="images/hellokittysuccessfulinlife.jpg" alt="Carousel Slide 6" class="carousel-slide">
+                            <img src="images/hellokittydrawing.jpg" alt="Carousel Slide 7" class="carousel-slide">
+                            <img src="images/hellokittyfamily.jpg" alt="Carousel Slide 8" class="carousel-slide">
+    
+                    </div>
+                    <div class="carousel-dots">
+                        </div>
+                </div>
+            </div>
+
+            <div class="scrollable-home-content">
+                </div>
+            
+            </section>
+
+
+        <section id="about-project" class="content-section hidden-section">
+            <h2 style="margin-bottom: 20px;">About Our Project</h2> 
+            <div class="about-content-grid">
+                <div class="project-statement-box glass-box">
+                    <h2>Our Project Mission Statement</h2>
+                    <p class="mission-text">
+                        This website serves as a collaborative portfolio, showcasing our ability to apply theoretical web development knowledge (HTML, CSS, JavaScript) into practical, aesthetically pleasing user interfaces. Our primary goal is to demonstrate mastery over modern design trends, specifically Glassmorphism, while maintaining robust, accessible, and high-quality code structure. This is a testament to our individual proficiencies and combined teamwork in delivering front-end excellence.
+                    </p>
+                </div>
+                <div class="project-methodology-box glass-box">
+                    <h2>Project Creation and Coding Process</h2>
+                    <p>
+                        Our project began with a collaborative design phase where we decided on the Glassmorphism aesthetic, choosing the soft pink and blue color scheme to represent our individual design and technical specialties. We first established the foundational HTML structure for all sections (Home, About, Profile, Contact). Next, we focused on the CSS styling in `style.css`, implementing the full-width layout, responsive media queries, and the glassmorphism effects for a modern look. Finally, the JavaScript was implemented to manage the single-page application (SPA) navigation, the dynamic photo carousel, and the member profile view switching, ensuring a smooth and interactive user experience. Every line of code was reviewed by both of us to maintain technical accuracy and design consistency.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+
+        <section id="profile-details" class="content-section profile-view-container hidden-section">
+            <h2>Meet the Creators</h2>
+            
+            <div id="initial-profiles" class="initial-view">
+                <div class="toggle-buttons">
+                    <button class="profile-card member1-card" onclick="showMemberProfile('member1')">
+                        <img src="images/hellokitty.jpg" alt="Jocel Kai's Photo" class="toggle-photo">
+                        <p class="member-name"><span class="name-text">Jocel Kai Binalla</span><span class="action-btn">View My Profile →</span></p>
+                    </button>
+                    <button class="profile-card member2-card" onclick="showMemberProfile('member2')">
+                        <img src="images/hellokitty2.jpg" alt="Jolalyn Macadat's Photo" class="toggle-photo">
+                        <p class="member-name"><span class="name-text">Jolalyn Macadat</span><span class="action-btn blue-btn">View My Profile →</span></p>
+                    </button>
+                </div>
+            </div>
+
+            <div id="detailed-profile-view" class="detail-view">
+
+                <button class="back-btn" onclick="showInitialView()">← Back to Creators</button>
+
+                <div id="member1" class="member-content">
+                    <div class="profile-container profile-main-info">
+                        <div class="profile-header-details">
+                            <img src="images/hellokitty.jpg" alt="Jocel Kai's Photo" class="detail-photo">
+                            <div><h3>Jocel Kai's Profile</h3><p class="role-tag">Design & Aesthetic Lead</p></div>
+                        </div>
+                        
+                        <div class="profile-bio-content">
+                            <p>Hello! I’m Jocel Kai Binalla, 18 years old, born on October 7, 2007, and proudly from Tabaco City, Albay. I am currently studying at Bicol University where I continue to learn, grow, and shape my goals for the future. I enjoy doing makeup, reading books, watching movies, and playing my favorite games during my free time. These hobbies keep me inspired, relaxed, and motivated as I continue my journey as a student.</p>
+                            
+                            <div class="extra-photos-grid">
+                                <img src="images/hellokitty2.jpg" alt="Jocel Kai Extra Photo 1" class="extra-photo">
+                                <img src="images/hellokittyfamily.jpg" alt="Jocel Kai Extra Photo 2" class="extra-photo">
+                            </div>
+                        </div>
+                        </div>
+                    <div class="profile-container">
+                        <section id="skills-member1" class="profile-subsection">
+                            <h2>Jocel Kai's Skills</h2>
+                            <div class="skills-list elegant-list"> 
+                                <div class="skill-item">
+                                    <img src="images/hellokittydoingmakeupyarn.jpg" alt="Make Up Icon" class="skill-list-icon">
+                                    <div class="skill-info">
+                                        <h3>Make Up Artist</h3>
+                                        <p>Proficient in aesthetic application techniques for various styles and events.</p>
+                                    </div>
+                                </div>
+                                <div class="skill-item">
+                                    <img src="images/hellokittynagdedesign.jpg" alt="Canva Icon" class="skill-list-icon">
+                                    <div class="skill-info">
+                                        <h3>Designing in Canva</h3>
+                                        <p>Creating professional-quality graphics, presentations, and documents quickly.</p>
+                                    </div>
+                                </div>
+                                <div class="skill-item">
+                                    <img src="images/hellokittynageexcel.jpg" alt="Excel Icon" class="skill-list-icon">
+                                    <div class="skill-info">
+                                        <h3>Excel</h3>
+                                        <p>Organizing, analyzing data, and managing spreadsheets efficiently for reports.</p>
+                                    </div>
+                                </div>
+                                <div class="skill-item">
+                                    <img src="images/hellokittynagwworddocument.jpg" alt="Word Icon" class="skill-list-icon">
+                                    <div class="skill-info">
+                                        <h3>Word Document</h3>
+                                        <p>Creating, formatting, and editing professional documents and reports.</p>
+                                    </div>
+                                </div>
+                                <div class="skill-item">
+                                    <img src="images/hellokittytimemanagement.jpg" alt="Time Icon" class="skill-list-icon">
+                                    <div class="skill-info">
+                                        <h3>Time Management</h3>
+                                        <p>Effectively planning and organizing time to meet deadlines and complete tasks.</p>
+                                    </div>
+                                </div>
+                                <div class="skill-item">
+                                    <img src="images/hellokittydrawing.jpg" alt="Drawing Icon" class="skill-list-icon">
+                                    <div class="skill-info">
+                                        <h3>Drawing</h3>
+                                        <p>Skilled in various drawing mediums and techniques to convey ideas visually.</p>
+                                    </div>
+                                </div>
+                            </div>
+                            </section>
+                    </div>
+                    <div class="profile-container secondary-bg">
+                        <section id="goals-member1" class="profile-subsection">
+                            <h2>Jocel Kai's Goals</h2>
+                            <div class="goals-list elegant-list">
+                                <div class="skill-item">
+                                    <img src="images/hellokittystudying.jpg" alt="Educational Goal Icon" class="skill-list-icon">
+                                    <div class="skill-info">
+                                        <h3>Educational Goal</h3>
+                                        <p>My goal is to graduate from college and find a great job in the future.</p>
+                                    </div>
+                                </div>
+                                <div class="skill-item">
+                                    <img src="images/hellokittysuccessfulinlife.jpg" alt="Career Goal Icon" class="skill-list-icon">
+                                    <div class="skill-info">
+                                        <h3>Career Success</h3>
+                                        <p>I aim to become a successful woman and build a beautiful future for myself.</p>
+                                    </div>
+                                </div>
+                                <div class="skill-item">
+                                    <img src="images/hellokittyfamily.jpg" alt="Personal Goal Icon" class="skill-list-icon">
+                                    <div class="skill-info">
+                                        <h3>Personal Life</h3>
+                                        <p>I hope to have a wonderful and loving family in the future.</p>
+                                    </div>
+                                </div>
+                            </div>
+                            </section>
+                    </div>
+                </div>
+
+                <div id="member2" class="member-content blue-theme">
+                    <div class="profile-container profile-main-info">
+                        <div class="profile-header-details">
+                            <img src="images/hellokitty2.jpg" alt="Jolalyn Macadat's Photo" class="detail-photo">
+                            <div><h3>Jolalyn's Profile</h3><p class="role-tag">Structure & Technical Lead</p></div>
+                        </div>
+                        
+                        <div class="profile-bio-content">
+                            <p>Hello! I’m Jolalyn Macadat, 19 years old, born on March 12, 2006, in Legazpi City, Albay. I am also studying at Bicol University, where I continue to develop my skills and work toward my goals. I enjoy spending my time reading, watching movies, and exploring new hobbies that keep me inspired and productive. These interests help me stay motivated and balanced as I grow both as a student and as a person.</p>
+
+                            <div class="extra-photos-grid">
+                                <img src="images/hellokitty.jpg" alt="Jolalyn Extra Photo 1" class="extra-photo">
+                                <img src="images/hellokittystudying.jpg" alt="Jolalyn Extra Photo 2" class="extra-photo">
+                            </div>
+                        </div>
+                        </div>
+                    <div class="profile-container">
+                        <section id="skills-member2" class="profile-subsection">
+                            <h2>Jolalyn's Skills</h2>
+                            <div class="skills-list elegant-list">
+                                <div class="skill-item">
+                                    <img src="images/hellokitty2.jpg" alt="Dancing Icon" class="skill-list-icon">
+                                    <div class="skill-info">
+                                        <h3>Dancing</h3>
+                                        <p>I love dancing when no one is watching.</p>
+                                    </div>
+                                </div>
+                                <div class="skill-item">
+                                    <img src="images/hellokittynagdedesign.jpg" alt="Canva Icon" class="skill-list-icon">
+                                    <div class="skill-info">
+                                        <h3>Canva Designing</h3>
+                                        <p>My passion is to design a beautiful templates in canva.</p>
+                                    </div>
+                                </div>
+                                <div class="skill-item">
+                                    <img src="images/excelskills.jpg" alt="HTML Icon" class="skill-list-icon">
+                                    <div class="skill-info">
+                                        <h3>Excel skills</h3>
+                                        <p>I can organize data and create basic spreadsheets.</p>
+                                    </div>
+                                </div>
+                                <div class="skill-item">
+                                    <img src="images/wordskills.jpg" alt="CSS Icon" class="skill-list-icon">
+                                    <div class="skill-info">
+                                        <h3>Word Document</h3>
+                                        <p>I can write and format documents clearly.</p>
+                                    </div>
+                                </div>
+                                <div class="skill-item">
+                                    <img src="images/codingskills.jpg" alt="Git Icon" class="skill-list-icon">
+                                    <div class="skill-info">
+                                        <h3>Coding</h3>
+                                        <p>I can create simple programs and understand basic code.</p>
+                                    </div>
+                                </div>
+                                <div class="skill-item">
+                                    <img src="images/timemanagement.jpg" alt="Accuracy Icon" class="skill-list-icon">
+                                    <div class="skill-info">
+                                        <h3>time Management</h3>
+                                        <p>I can manage my tasks and finish work on time.</p>
+                                    </div>
+                                </div>
+                            </div>
+                            </section>
+                    </div>
+                    <div class="profile-container secondary-bg">
+                        <section id="goals-member2" class="profile-subsection">
+                            <h2>Jolalyn's Goals</h2>
+                            <div class="goals-list elegant-list">
+                                <div class="skill-item">
+                                    <img src="images/hellokittysuccessfulinlife.jpg" alt="Backend Goal Icon" class="skill-list-icon">
+                                    <div class="skill-info">
+                                        <h3>Successful Life</h3>
+                                        <p>I want to build a stable, happy, and successful future.</p>
+                                    </div>
+                                </div>
+                                <div class="skill-item">
+                                    <img src="images/hellokittyfamily.jpg" alt="WCAG Goal Icon" class="skill-list-icon">
+                                    <div class="skill-info">
+                                        <h3>Future Job</h3>
+                                        <p>I aim to secure a good and stable job.</p>
+                                    </div>
+                                </div>
+                                <div class="skill-item">
+                                    <img src="images/hellokittystudying.jpg" alt="Project Goal Icon" class="skill-list-icon">
+                                    <div class="skill-info">
+                                        <h3>Graduate in College</h3>
+                                        <p>I want to finish my studies and start working after graduation.</p>
+                                    </div>
+                                </div>
+                            </div>
+                            </section>
+                    </div>
+                </div>             
+            </div>
+        </section>
+
+
+        <section id="contact-info" class="content-section contact-section hidden-section">
+            <div class="contact-box glass-box">
+                <h2>Contact Information</h2>
+                <p>We are always open to collaboration and new opportunities. Feel free to reach out to us!</p>
+                <div class="contact-details">
+                    <div class="contact-item">
+                        <h3>Jocel Kai Binalla</h3>
+                       <a href="mailto:jocelkaiborazon.binalla25@bicol-u.edu.ph" class="contact-email pink-email">jocelkaiborazon.binalla25@bicol-u.edu.ph</a>
+                    </div>
+                    <div class="contact-item">
+                        <h3>Jolalyn Macadat</h3>
+                       <a href="mailto:jolalyn.macadat@gmail.com" class="contact-email blue-email">jolalyn.macadat@gmail.com</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="modern-footer">
+        <p>&copy; 2025 | Jola & Jkai. All Rights Reserved</p>
+    </footer>
+
+
+    <script>
+        // JavaScript code for navigation
+        const sections = {
+            'home-section': document.getElementById('home-section'),
+            'about-project': document.getElementById('about-project'),
+            'profile-details': document.getElementById('profile-details'),
+            'contact-info': document.getElementById('contact-info')
+        };
+        const navLinks = document.querySelectorAll('.nav-link');
+
+        // Logic for Profile section
+        const initialProfiles = document.getElementById('initial-profiles');
+        const detailedView = document.getElementById('detailed-profile-view');
+        const member1Content = document.getElementById('member1');
+        const member2Content = document.getElementById('member2');
+
+        function showSection(targetId) {
+            Object.keys(sections).forEach(id => {
+                if (id === targetId) {
+                    sections[id].classList.remove('hidden-section');
+                    sections[id].classList.add('active-section');
+                    if (targetId === 'profile-details') {
+                        showInitialView();
+                    }
+                } else {
+                    sections[id].classList.remove('active-section');
+                    sections[id].classList.add('hidden-section');
+                }
+            });
+
+            navLinks.forEach(link => {
+                if (link.getAttribute('href').includes(targetId)) {
+                    link.classList.add('active');
+                } else {
+                    link.classList.remove('active');
+                }
+            });
+        
+            document.getElementById(targetId).scrollIntoView({ behavior: 'smooth' });
+        }
+        
+        function showInitialView() {
+            initialProfiles.style.display = 'flex';
+            detailedView.style.display = 'none';
+            member1Content.style.display = 'none';
+            member2Content.style.display = 'none';
+        }
+
+        function showMemberProfile(memberId) {
+            initialProfiles.style.display = 'none';
+            detailedView.style.display = 'block';
+            
+            if (memberId === 'member1') {
+                member1Content.style.display = 'block';
+                member2Content.style.display = 'none';
+            } else if (memberId === 'member2') {
+                member1Content.style.display = 'none';
+                member2Content.style.display = 'block';
+            }
+        
+            document.getElementById('profile-details').scrollIntoView({ behavior: 'smooth' });
+        }
+        
+        document.addEventListener('DOMContentLoaded', () => {
+            // Initial setup
+            Object.keys(sections).forEach(id => {
+                sections[id].classList.add('hidden-section');
+            });
+            sections['home-section'].classList.remove('hidden-section');
+            showInitialView(); 
+
+            navLinks.forEach(link => {
+                link.addEventListener('click', (e) => {
+                    e.preventDefault();
+                    const targetId = e.target.closest('a').getAttribute('href').substring(1);
+                    showSection(targetId);
+                });
+            });
+        
+            // Carousel Logic (Manual Navigation & Auto Slide)
+            const carouselTrack = document.querySelector('#home-carousel .carousel-track');
+            const slides = document.querySelectorAll('#home-carousel .carousel-slide');
+            const dotsContainer = document.querySelector('#home-carousel .carousel-dots');
+            const slideCount = slides.length; 
+            let currentSlide = 0;
+            const slideDuration = 4000; // 4 seconds per slide
+            let autoSlideInterval;
+            
+            function goToSlide(index) {
+                if (index < 0 || index >= slideCount) return;
+                currentSlide = index;
+                // Updated calculation to handle 8 slides (100% / 8 = 12.5%)
+                const offset = -currentSlide * (100 / slideCount);
+                carouselTrack.style.transform = `translateX(${offset}%)`;
+
+                // Update dots appearance
+                document.querySelectorAll('.dot').forEach((dot, i) => {
+                    dot.classList.toggle('active', i === currentSlide);
+                });
+            }
+
+            function startAutoSlide() {
+                clearInterval(autoSlideInterval);
+                autoSlideInterval = setInterval(() => {
+                    const nextSlide = (currentSlide + 1) % slideCount;
+                    goToSlide(nextSlide);
+                }, slideDuration);
+            }
+            
+            function initializeCarousel() {
+                // Generate dots
+                slides.forEach((_, index) => {
+                    const dot = document.createElement('div');
+                    dot.classList.add('dot');
+                    dot.addEventListener('click', () => {
+                        goToSlide(index);
+                        startAutoSlide(); 
+
+                    });
+                    dotsContainer.appendChild(dot);
+                });
+                goToSlide(0);
+                startAutoSlide();
+            }
+
+           
+            document.querySelectorAll('.teaser-link').forEach(link => {
+                link.addEventListener('click', (e) => {
+                    e.preventDefault();
+                    const targetId = e.target.closest('a').getAttribute('href').substring(1);
+                    showSection(targetId);
+                });
+            });
+
+
+            initializeCarousel();
+        });
+    </script>
+</body>
+</html>
